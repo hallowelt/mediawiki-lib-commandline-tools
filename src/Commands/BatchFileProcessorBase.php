@@ -54,7 +54,7 @@ abstract class BatchFileProcessorBase extends Command implements LoggerAwareInte
 	/**
 	 * @inheritDoc
 	 */
-	protected function configure() {
+	protected function configure(): void {
 		$this
 			->setDefinition( new Input\InputDefinition( [
 				new Input\InputOption(
@@ -72,7 +72,7 @@ abstract class BatchFileProcessorBase extends Command implements LoggerAwareInte
 				)
 			] ) );
 
-		return parent::configure();
+		parent::configure();
 	}
 
 	/**
